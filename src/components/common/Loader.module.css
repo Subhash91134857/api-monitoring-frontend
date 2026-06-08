@@ -1,0 +1,57 @@
+/* src/components/common/Loader.module.css */
+
+.fullScreenLoader {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(8px);
+  z-index: 9999;
+}
+
+.loaderContainer {
+  text-align: center;
+}
+
+.spinner {
+  width: 48px;
+  height: 48px;
+  border: 3px solid rgba(102, 126, 234, 0.1);
+  border-top-color: #667eea;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+  margin-bottom: 16px;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.loaderWrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 32px;
+  gap: 16px;
+}
+
+.circularLoader {
+  color: #667eea;
+}
+
+.loaderText {
+  color: #718096;
+  font-weight: 500;
+}
+
+[data-theme="dark"] .fullScreenLoader {
+  background: rgba(26, 26, 46, 0.95);
+}

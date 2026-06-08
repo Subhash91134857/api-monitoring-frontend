@@ -1,0 +1,167 @@
+.sidebarContainer {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  border:2px solid red;
+  background: linear-gradient(180deg, #ffffff 0%, #f8f9fa 100%);
+  border-right: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+/* Logo Section */
+.logoSection {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 11px 14px;
+  min-height: 60px;
+}
+
+.logoWrapper {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.logoIcon {
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.3);
+}
+
+.logoText {
+  font-weight: 700;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.toggleBtn {
+  color: #667eea;
+  transition: transform 0.3s ease;
+}
+
+.toggleBtn:hover {
+  background: rgba(102, 126, 234, 0.1);
+  transform: scale(1.05);
+}
+
+/* Divider */
+.divider {
+  margin: 8px 16px;
+  background: rgba(0, 0, 0, 0.08);
+}
+
+/* Navigation List */
+.navList {
+  flex: 1;
+  padding: 8px 12px;
+}
+
+.navItem {
+  border-radius: 12px;
+  margin-bottom: 4px;
+  transition: all 0.3s ease;
+}
+
+.navItem:hover {
+  background: rgba(102, 126, 234, 0.08);
+  transform: translateX(4px);
+}
+
+.activeNavItem {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.3);
+}
+
+.activeNavItem:hover {
+  background: linear-gradient(135deg, #5a6fd6 0%, #684292 100%);
+  transform: translateX(4px);
+}
+
+.activeNavItem .MuiListItemIcon-root {
+  color: white;
+}
+
+/* Sub Navigation Items */
+.subNavItem {
+  border-radius: 10px;
+  margin-left: 16px;
+  margin-bottom: 2px;
+  padding-left: 16px;
+}
+
+.subNavItem:hover {
+  background: rgba(102, 126, 234, 0.08);
+}
+
+.activeSubNavItem {
+  background: rgba(102, 126, 234, 0.12);
+  color: #667eea;
+}
+
+/* User Section */
+.userSection {
+  padding: 16px 12px;
+  border-top: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.userButton {
+  border-radius: 12px;
+  margin-bottom: 8px;
+  transition: all 0.3s ease;
+}
+
+.userButton:hover {
+  background: rgba(102, 126, 234, 0.08);
+}
+
+.userAvatar {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  box-shadow: 0 2px 8px rgba(102, 126, 234, 0.3);
+}
+
+.userName {
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.userRole {
+  color: var(--text-secondary);
+}
+
+.logoutButton {
+  border-radius: 12px;
+  transition: all 0.3s ease;
+}
+
+.logoutButton:hover {
+  background: rgba(245, 101, 101, 0.1);
+}
+
+/* Dark Mode Styles */
+[data-theme="dark"] .sidebarContainer {
+  background: linear-gradient(180deg, #1a1a2e 0%, #2d2d3d 100%);
+  border-right-color: rgba(255, 255, 255, 0.08);
+}
+
+[data-theme="dark"] .divider {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+[data-theme="dark"] .userSection {
+  border-top-color: rgba(255, 255, 255, 0.08);
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .desktopDrawer {
+    display: none;
+  }
+}

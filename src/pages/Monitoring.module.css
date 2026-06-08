@@ -1,0 +1,144 @@
+.container {
+  animation: fadeIn 0.5s ease-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.title {
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.subtitle {
+  color: var(--text-secondary);
+  margin-top: 4px;
+}
+
+.addButton {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 12px;
+  padding: 10px 24px;
+  text-transform: none;
+  font-weight: 600;
+}
+
+.addButton:hover {
+  background: linear-gradient(135deg, #5a6fd6 0%, #684292 100%);
+  transform: translateY(-2px);
+}
+
+/* Stats Card */
+.statsCard {
+  margin-bottom: 24px;
+  border-radius: 16px;
+}
+
+.statBox {
+  text-align: center;
+}
+
+.statLabel {
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.statValue {
+  font-weight: 700;
+  margin-top: 8px;
+}
+
+/* Table Card */
+.tableCard {
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.tabs {
+  margin-bottom: 16px;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.tableContainer {
+  overflow-x: auto;
+}
+
+.category {
+  color: var(--text-secondary);
+}
+
+.url {
+  max-width: 200px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.loader {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+}
+
+/* Dialog Styles */
+.dialogTitle {
+  font-weight: 700;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.dialogContent {
+  margin-top: 16px;
+}
+
+.dialogActions {
+  padding: 16px 24px;
+  border-top: 1px solid var(--border-light);
+}
+
+.saveButton {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 8px;
+  text-transform: none;
+  font-weight: 600;
+}
+
+/* Dark Mode */
+[data-theme="dark"] .statsCard,
+[data-theme="dark"] .tableCard {
+  background: #2d2d3d;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .header {
+    flex-direction: column;
+  }
+  
+  .addButton {
+    width: 100%;
+  }
+  
+  .statValue {
+    font-size: 1.5rem;
+  }
+}

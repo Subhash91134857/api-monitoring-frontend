@@ -1,0 +1,30 @@
+.header {
+  transition: all 0.3s ease;
+}
+
+.searchInput {
+  transition: width 0.3s ease;
+}
+
+.searchInput:focus-within {
+  width: 300px;
+}
+
+.notificationBadge {
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.1);
+  }
+}
+
+/* Dark Mode */
+[data-theme="dark"] .header {
+  background: rgba(26, 26, 46, 0.95);
+  backdrop-filter: blur(10px);
+}

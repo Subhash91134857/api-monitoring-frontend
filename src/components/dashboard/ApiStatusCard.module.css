@@ -1,0 +1,43 @@
+/* src/components/dashboard/ApiStatusCard.module.css */
+
+.apiCard {
+  cursor: pointer;
+  transition: all 0.3s ease;
+  height: 100%;
+  border-radius: 20px;
+}
+
+.apiCard:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+}
+
+.apiName {
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.statusChip {
+  font-weight: 500;
+}
+
+.metricLabel {
+  color: var(--text-secondary);
+  font-size: 0.7rem;
+  text-transform: uppercase;
+}
+
+.metricValue {
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.uptimeProgress {
+  margin-top: 12px;
+  height: 4px;
+  border-radius: 2px;
+}
+
+[data-theme="dark"] .apiCard {
+  background: #2d2d3d;
+}

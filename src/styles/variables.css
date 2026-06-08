@@ -1,0 +1,93 @@
+:root {
+  /* Colors */
+  --primary-main: #667eea;
+  --primary-light: #8298f0;
+  --primary-dark: #4c6ef5;
+  --primary-gradient: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  
+  --secondary-main: #764ba2;
+  --secondary-light: #9065b5;
+  --secondary-dark: #5c3a7f;
+  
+  --success-main: #48bb78;
+  --success-light: #68d391;
+  --success-dark: #2f855a;
+  
+  --error-main: #f56565;
+  --error-light: #fc8181;
+  --error-dark: #c53030;
+  
+  --warning-main: #ed8936;
+  --warning-light: #fbd38d;
+  --warning-dark: #c05621;
+  
+  --info-main: #4299e1;
+  --info-light: #90cdf4;
+  --info-dark: #2b6cb0;
+  
+  /* Status Colors */
+  --status-up: #48bb78;
+  --status-down: #f56565;
+  --status-degraded: #ed8936;
+  --status-unknown: #a0aec0;
+  
+  /* Text Colors */
+  --text-primary: #1a202c;
+  --text-secondary: #4a5568;
+  --text-disabled: #a0aec0;
+  --text-hint: #718096;
+  
+  /* Background Colors */
+  --bg-default: #f7fafc;
+  --bg-paper: #ffffff;
+  --bg-dark: #1a1a2e;
+  
+  /* Border Colors */
+  --border-light: #e2e8f0;
+  --border-main: #cbd5e0;
+  --border-dark: #a0aec0;
+  
+  /* Spacing */
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 32px;
+  --spacing-2xl: 48px;
+  --spacing-3xl: 64px;
+  
+  /* Border Radius */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-2xl: 20px;
+  --radius-round: 50%;
+  
+  /* Shadows */
+  --shadow-sm: 0px 2px 4px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0px 4px 8px rgba(0, 0, 0, 0.05);
+  --shadow-lg: 0px 8px 16px rgba(0, 0, 0, 0.05);
+  --shadow-xl: 0px 12px 24px rgba(0, 0, 0, 0.05);
+  --shadow-2xl: 0px 16px 32px rgba(0, 0, 0, 0.05);
+  
+  /* Transitions */
+  --transition-fast: 0.2s ease;
+  --transition-normal: 0.3s ease;
+  --transition-slow: 0.5s ease;
+  
+  /* Z-Index */
+  --z-drawer: 1200;
+  --z-modal: 1300;
+  --z-tooltip: 1500;
+}
+
+/* Dark Mode Variables */
+[data-theme="dark"] {
+  --text-primary: #ffffff;
+  --text-secondary: #a0aec0;
+  --bg-default: #1a1a2e;
+  --bg-paper: #2d2d3d;
+  --border-light: #2d2d3d;
+  --border-main: #404050;
+}

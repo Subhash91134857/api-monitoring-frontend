@@ -1,0 +1,48 @@
+.layoutContainer {
+  display: flex;
+  min-height: 100vh;
+  background: var(--bg-default);
+}
+
+.mainContent {
+  flex: 1;
+  min-width: 0; 
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.contentWrapper {
+  flex: 1;
+  width: 100%;
+  padding: 24px;
+  animation: fadeIn 0.5s ease-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 900px) {
+  .mainContent {
+    margin-left: 0 !important;
+  }
+
+  .contentWrapper {
+    padding: 16px;
+  }
+}
+
+@media (max-width: 600px) {
+  .contentWrapper {
+    padding: 12px;
+  }
+}

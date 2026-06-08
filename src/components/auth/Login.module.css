@@ -1,0 +1,159 @@
+/* src/components/auth/Login.module.css */
+
+.loginContainer {
+  width: 100%;
+  max-width: 420px;
+}
+
+.title {
+  font-weight: 800;
+  margin-bottom: 12px;
+  color: var(--text-primary);
+  letter-spacing: -0.02em;
+}
+
+.subtitle {
+  color: var(--text-secondary);
+  margin-bottom: 32px;
+}
+
+.errorAlert {
+  border-radius: 14px;
+  margin-bottom: 24px;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.textField {
+  width: 100%;
+}
+
+.textField :global(.MuiOutlinedInput-root) {
+  border-radius: 14px;
+  transition: all 0.3s ease;
+  background: #f8f9fa;
+}
+
+.textField :global(.MuiOutlinedInput-root:hover) {
+  background: #ffffff;
+}
+
+.textField :global(.MuiOutlinedInput-root.Mui-focused) {
+  background: #ffffff;
+  box-shadow: 0 2px 8px rgba(102, 126, 234, 0.12);
+}
+
+.textField :global(.MuiOutlinedInput-notchedOutline) {
+  border-color: #e2e8f0;
+  border-width: 1.5px;
+}
+
+.textField :global(.MuiOutlinedInput-root.Mui-focused .MuiOutlinedInput-notchedOutline) {
+  border-color: #667eea;
+}
+
+.textField :global(.MuiInputBase-input) {
+  padding: 14px;
+  font-size: 0.9375rem;
+}
+
+.inputIcon {
+  color: #a0aec0;
+  transition: color 0.3s ease;
+}
+
+.textField :global(.Mui-focused) .inputIcon {
+  color: #667eea;
+}
+
+.formOptions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 4px 0 8px;
+}
+
+.rememberCheckbox :global(.MuiTypography-root) {
+  font-size: 0.875rem;
+}
+
+.forgotLink {
+  color: #667eea;
+  text-decoration: none;
+  font-size: 0.875rem;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.forgotLink:hover {
+  color: #764ba2;
+  text-decoration: underline;
+}
+
+.submitButton {
+  height: 50px !important;
+  border-radius: 14px !important;
+  font-weight: 700 !important;
+  font-size: 1rem !important;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  transition: all 0.3s ease !important;
+  box-shadow: 0 4px 14px rgba(102, 126, 234, 0.25);
+  margin-top: 4px;
+  text-transform: none;
+}
+
+.submitButton:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(102, 126, 234, 0.35);
+}
+
+.signupPrompt {
+  text-align: center;
+  margin-top: 24px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border-light);
+}
+
+.signupLink {
+  color: #667eea;
+  text-decoration: none;
+  font-weight: 700;
+  transition: color 0.3s ease;
+}
+
+.signupLink:hover {
+  color: #764ba2;
+  text-decoration: underline;
+}
+
+/* Dark Mode */
+[data-theme="dark"] .textField :global(.MuiOutlinedInput-root) {
+  background: #2d2d3d;
+}
+
+[data-theme="dark"] .textField :global(.MuiOutlinedInput-root:hover) {
+  background: #3d3d4d;
+}
+
+[data-theme="dark"] .textField :global(.MuiOutlinedInput-root.Mui-focused) {
+  background: #3d3d4d;
+}
+
+[data-theme="dark"] .signupPrompt {
+  border-top-color: #2d2d3d;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .title {
+    font-size: 1.5rem;
+  }
+  
+  .submitButton {
+    height: 46px !important;
+  }
+}

@@ -1,0 +1,160 @@
+/* src/components/auth/Register.module.css */
+
+.registerContainer {
+  width: 100%;
+  max-width: 500px;
+}
+
+.title {
+  font-weight: 800;
+  margin-bottom: 12px;
+  color: var(--text-primary);
+  letter-spacing: -0.02em;
+}
+
+.subtitle {
+  color: var(--text-secondary);
+  margin-bottom: 32px;
+}
+
+.stepper {
+  margin-bottom: 32px;
+}
+
+.errorAlert {
+  border-radius: 14px;
+  margin-bottom: 24px;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.stepContent {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.textField {
+  width: 100%;
+}
+
+.textField :global(.MuiOutlinedInput-root) {
+  border-radius: 14px;
+  background: #f8f9fa;
+}
+
+.textField :global(.MuiOutlinedInput-root:hover) {
+  background: #ffffff;
+}
+
+.textField :global(.MuiOutlinedInput-root.Mui-focused) {
+  background: #ffffff;
+  box-shadow: 0 2px 8px rgba(102, 126, 234, 0.12);
+}
+
+.textField :global(.MuiOutlinedInput-notchedOutline) {
+  border-color: #e2e8f0;
+  border-width: 1.5px;
+}
+
+.textField
+  :global(.MuiOutlinedInput-root.Mui-focused .MuiOutlinedInput-notchedOutline) {
+  border-color: #667eea;
+}
+
+.textField :global(.MuiInputBase-input) {
+  padding: 14px;
+  font-size: 0.9375rem;
+}
+
+.inputIcon {
+  color: #a0aec0;
+}
+
+.infoAlert {
+  border-radius: 14px;
+  margin-top: 8px;
+}
+
+.buttonGroup {
+  display: flex;
+  gap: 16px;
+  margin-top: 8px;
+}
+
+.backButton {
+  flex: 1;
+  border-radius: 14px;
+  padding: 12px;
+  text-transform: none;
+  font-weight: 600;
+}
+
+.nextButton {
+  flex: 1;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 14px;
+  padding: 12px;
+  text-transform: none;
+  font-weight: 600;
+}
+
+.submitButton {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 14px;
+  padding: 12px;
+  font-weight: 600;
+  text-transform: none;
+}
+
+.loginPrompt {
+  text-align: center;
+  margin-top: 24px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border-light);
+}
+
+.loginLink {
+  color: #667eea;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.loginLink:hover {
+  text-decoration: underline;
+}
+
+/* Dark Mode */
+[data-theme="dark"] .textField :global(.MuiOutlinedInput-root) {
+  background: #2d2d3d;
+}
+
+[data-theme="dark"] .textField :global(.MuiOutlinedInput-root:hover) {
+  background: #3d3d4d;
+}
+
+[data-theme="dark"] .textField :global(.MuiOutlinedInput-root.Mui-focused) {
+  background: #3d3d4d;
+}
+
+[data-theme="dark"] .loginPrompt {
+  border-top-color: #2d2d3d;
+}
+
+@media (max-width: 600px) {
+  .title {
+    font-size: 1.5rem;
+  }
+
+  .stepper :global(.MuiStepLabel-label) {
+    font-size: 0.75rem;
+  }
+
+  .buttonGroup {
+    flex-direction: column;
+  }
+}

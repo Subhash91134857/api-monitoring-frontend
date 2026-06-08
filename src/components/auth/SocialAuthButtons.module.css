@@ -1,0 +1,50 @@
+/* src/components/auth/SocialAuthButtons.module.css */
+
+.divider {
+  margin: 20px 0 24px !important;
+}
+
+.divider :global(.MuiDivider-wrapper) {
+  color: var(--text-secondary);
+  font-size: 0.8125rem;
+  font-weight: 500;
+}
+
+.socialButtons {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.socialButton {
+  height: 48px !important;
+  border-radius: 14px !important;
+  font-weight: 600 !important;
+  text-transform: none !important;
+  font-size: 0.875rem !important;
+  border: 1.5px solid #e2e8f0 !important;
+  color: #4a5568 !important;
+  transition: all 0.3s ease;
+}
+
+.socialButton:hover {
+  transform: translateY(-1px);
+  border-color: #667eea !important;
+  background: #f8f9ff !important;
+}
+
+[data-theme="dark"] .socialButton {
+  border-color: #3d3d4d !important;
+  color: #a0aec0 !important;
+}
+
+[data-theme="dark"] .socialButton:hover {
+  border-color: #667eea !important;
+  background: rgba(102, 126, 234, 0.1) !important;
+}
+
+@media (max-width: 600px) {
+  .socialButton {
+    height: 44px !important;
+  }
+}

@@ -1,0 +1,241 @@
+.container {
+  animation: fadeIn 0.5s ease-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 32px;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.title {
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.subtitle {
+  color: var(--text-secondary);
+  margin-top: 4px;
+}
+
+.refreshButton {
+  border-radius: 10px;
+  text-transform: none;
+}
+
+.statsGrid {
+  margin-bottom: 32px;
+}
+
+.statCard {
+  border-radius: 16px;
+  transition: transform 0.3s ease;
+}
+
+.statCard:hover {
+  transform: translateY(-4px);
+}
+
+.statNumber {
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.statLabel {
+  color: var(--text-secondary);
+}
+
+.statIcon {
+  width: 48px;
+  height: 48px;
+}
+
+.tableCard {
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.tabs {
+  margin-bottom: 16px;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.tableContainer {
+  overflow-x: auto;
+}
+
+.incidentTitle {
+  color: var(--text-secondary);
+  max-width: 250px;
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.severityChip,
+.statusChip {
+  font-weight: 500;
+}
+
+.actionButton {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 8px;
+  text-transform: none;
+  font-weight: 500;
+  padding: 4px 12px;
+}
+
+.actionButton:hover {
+  background: linear-gradient(135deg, #5a6fd6 0%, #684292 100%);
+}
+
+/* Dialog Styles */
+.dialogTitle {
+  border-bottom: 1px solid var(--border-light);
+  padding: 20px 24px;
+}
+
+.dialogContent {
+  padding: 24px;
+}
+
+.dialogActions {
+  padding: 16px 24px;
+  border-top: 1px solid var(--border-light);
+}
+
+.incidentDetailTitle {
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.detailItem {
+  margin-bottom: 16px;
+}
+
+.detailLabel {
+  display: block;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+  text-transform: uppercase;
+  font-size: 0.7rem;
+  letter-spacing: 0.5px;
+}
+
+/* Timeline Styles */
+.timelineTitle {
+  margin-top: 24px;
+  margin-bottom: 16px;
+}
+
+.timeline {
+  position: relative;
+  padding-left: 20px;
+}
+
+.timelineItem {
+  position: relative;
+  margin-bottom: 24px;
+}
+
+.timelineDot {
+  position: absolute;
+  left: -20px;
+  top: 4px;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #667eea;
+  border: 2px solid white;
+  box-shadow: 0 0 0 2px #667eea;
+}
+
+.timelineLine {
+  position: absolute;
+  left: -16px;
+  top: 14px;
+  width: 2px;
+  height: calc(100% + 10px);
+  background: var(--border-light);
+}
+
+.timelineContent {
+  background: var(--bg-light);
+  padding: 12px 16px;
+  border-radius: 12px;
+}
+
+.timelineTime {
+  display: block;
+  color: var(--text-secondary);
+  margin-bottom: 8px;
+}
+
+.timelineUser {
+  display: block;
+  margin-top: 8px;
+  color: var(--text-secondary);
+}
+
+.resolveTextArea {
+  margin-top: 16px;
+}
+
+.resolveTextArea :global(.MuiOutlinedInput-root) {
+  border-radius: 12px;
+}
+
+.loader {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+}
+
+/* Dark Mode */
+[data-theme="dark"] .statCard,
+[data-theme="dark"] .tableCard {
+  background: #2d2d3d;
+}
+
+[data-theme="dark"] .timelineContent {
+  background: #2d2d3d;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  .statsGrid {
+    gap: 16px;
+  }
+  
+  .statNumber {
+    font-size: 1.5rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .statsGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

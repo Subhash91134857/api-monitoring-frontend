@@ -1,0 +1,77 @@
+/* src/components/dashboard/StatsCards.module.css */
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 24px;
+  margin-bottom: 32px;
+}
+
+.statCard {
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+  border-radius: 20px;
+}
+
+.statCard:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+}
+
+.statLabel {
+  color: var(--text-secondary);
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.statValue {
+  font-weight: 700;
+  margin-top: 8px;
+  color: var(--text-primary);
+}
+
+.statIconWrapper {
+  width: 48px;
+  height: 48px;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.statIconEmoji {
+  font-size: 24px;
+}
+
+.trendUp {
+  color: #48bb78;
+}
+
+.trendDown {
+  color: #f56565;
+}
+
+.statProgress {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+}
+
+[data-theme="dark"] .statCard {
+  background: #2d2d3d;
+}
+
+@media (max-width: 600px) {
+  .statsGrid {
+    gap: 16px;
+  }
+  
+  .statValue {
+    font-size: 1.5rem;
+  }
+}
